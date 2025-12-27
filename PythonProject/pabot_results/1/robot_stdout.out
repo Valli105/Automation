@@ -1,0 +1,32 @@
+==============================================================================
+PythonProject                                                                 
+==============================================================================
+PythonProject.Tests                                                           
+==============================================================================
+PythonProject.Tests.LoginTestCase                                             
+==============================================================================
+  
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\visha\PycharmProjects\PythonProject\tests\LoginTestCase.robot:7
+      Open Browser And Launch App    ${APP_URL}    ${BROWSER}
+      |  ${APP_URL} = http://leaftaps.com/opentaps/control/logout (str)
+      |  ${BROWSER} = Chrome (str)
+______________________________________________________________________________
+LoginTest                                                             | FAIL |
+Parent suite setup failed:
+No keyword with name 'Open Browser And Launch App' found. Did you try using keyword 'SeleniumLibrary.Open Browser' and forgot to use enough whitespace between keyword and arguments?
+------------------------------------------------------------------------------
+PythonProject.Tests.LoginTestCase                                     | FAIL |
+Suite setup failed:
+No keyword with name 'Open Browser And Launch App' found. Did you try using keyword 'SeleniumLibrary.Open Browser' and forgot to use enough whitespace between keyword and arguments?
+
+1 test, 0 passed, 1 failed
+==============================================================================
+PythonProject.Tests                                                   | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+PythonProject                                                         | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  C:\Users\visha\PycharmProjects\PythonProject\pabot_results\1\output.xml

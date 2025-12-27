@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2025-12-27T12:31:52.860027" rpa="false" schemaversion="5">
+<suite id="s1" name="PythonProject" source="C:\Users\visha\PycharmProjects\PythonProject">
+<suite id="s1-s1" name="Tests" source="C:\Users\visha\PycharmProjects\PythonProject\tests">
+<suite id="s1-s1-s1" name="LoginTestCase" source="C:\Users\visha\PycharmProjects\PythonProject\tests\LoginTestCase.robot">
+<kw name="Open Browser And Launch App" type="SETUP">
+<msg time="2025-12-27T12:31:53.474729" level="FAIL">No keyword with name 'Open Browser And Launch App' found. Did you try using keyword 'SeleniumLibrary.Open Browser' and forgot to use enough whitespace between keyword and arguments?</msg>
+<arg>${APP_URL}</arg>
+<arg>${BROWSER}</arg>
+<status status="FAIL" start="2025-12-27T12:31:53.474567" elapsed="0.000232">No keyword with name 'Open Browser And Launch App' found. Did you try using keyword 'SeleniumLibrary.Open Browser' and forgot to use enough whitespace between keyword and arguments?</status>
+</kw>
+<test id="s1-s1-s1-t1" name="LoginTest" line="20">
+<status status="FAIL" start="2025-12-27T12:31:53.475032" elapsed="0.002302">Parent suite setup failed:
+No keyword with name 'Open Browser And Launch App' found. Did you try using keyword 'SeleniumLibrary.Open Browser' and forgot to use enough whitespace between keyword and arguments?</status>
+</test>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-12-27T12:31:53.477906" elapsed="0.000299"/>
+</kw>
+<status status="FAIL" start="2025-12-27T12:31:52.911432" elapsed="0.566834">Suite setup failed:
+No keyword with name 'Open Browser And Launch App' found. Did you try using keyword 'SeleniumLibrary.Open Browser' and forgot to use enough whitespace between keyword and arguments?</status>
+</suite>
+<status status="FAIL" start="2025-12-27T12:31:52.910175" elapsed="0.568830"/>
+</suite>
+<status status="FAIL" start="2025-12-27T12:31:52.884855" elapsed="0.594537"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="PythonProject" id="s1" pass="0" fail="1" skip="0">PythonProject</stat>
+<stat name="Tests" id="s1-s1" pass="0" fail="1" skip="0">PythonProject.Tests</stat>
+<stat name="LoginTestCase" id="s1-s1-s1" pass="0" fail="1" skip="0">PythonProject.Tests.LoginTestCase</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

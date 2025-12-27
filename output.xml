@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2025-12-27T12:37:40.244824" rpa="false" schemaversion="5">
+<suite id="s1" name="LoginTestCase" source="C:\Users\visha\PycharmProjects\PythonProject\tests\LoginTestCase.robot">
+<kw name="Open Browser And Launch App" owner="CustKeywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:37:40.929450" level="INFO">Opening browser 'Chrome' to base url 'http://leaftaps.com/opentaps/control/logout'.</msg>
+<arg>${APP_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-12-27T12:37:40.929151" elapsed="5.207933"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-12-27T12:37:46.137487" elapsed="0.055035"/>
+</kw>
+<arg>${APP_URL}</arg>
+<arg>${BROWSER}</arg>
+<status status="PASS" start="2025-12-27T12:37:40.928260" elapsed="5.264688"/>
+</kw>
+<test id="s1-t1" name="LoginTest" line="20">
+<kw name="Initiate" owner="Initiate">
+<kw name="Create Log" owner="excellog">
+<msg time="2025-12-27T12:37:46.232833" level="INFO">${logsheet} = C:\Users\visha\PycharmProjects\PythonProject\resultlog\Execution_LoginTest_2025-12-27-123746.xlsx</msg>
+<var>${logsheet}</var>
+<arg>${logname}_${testflow}</arg>
+<status status="PASS" start="2025-12-27T12:37:46.196822" elapsed="0.036531"/>
+</kw>
+<kw name="Set Environment Variable" owner="OperatingSystem">
+<msg time="2025-12-27T12:37:46.235552" level="INFO">Environment variable 'logsheet' set to value 'C:\Users\visha\PycharmProjects\PythonProject\resultlog\Execution_LoginTest_2025-12-27-123746.xlsx'.</msg>
+<arg>logsheet</arg>
+<arg>${logsheet}</arg>
+<doc>Sets an environment variable to a specified value.</doc>
+<status status="PASS" start="2025-12-27T12:37:46.234232" elapsed="0.001596"/>
+</kw>
+<kw name="Set Environment Variable" owner="OperatingSystem">
+<msg time="2025-12-27T12:37:46.236911" level="INFO">Environment variable 'rspointer' set to value '0'.</msg>
+<arg>rspointer</arg>
+<arg>0</arg>
+<doc>Sets an environment variable to a specified value.</doc>
+<status status="PASS" start="2025-12-27T12:37:46.236406" elapsed="0.000704"/>
+</kw>
+<arg>LoginTest</arg>
+<status status="PASS" start="2025-12-27T12:37:46.195886" elapsed="0.041544"/>
+</kw>
+<kw name="Login with UserId and Password" owner="loginKeywords">
+<kw name="Get Environment Variable" owner="OperatingSystem">
+<msg time="2025-12-27T12:37:46.242980" level="INFO">${logs} = C:\Users\visha\PycharmProjects\PythonProject\resultlog\Execution_LoginTest_2025-12-27-123746.xlsx</msg>
+<var>${logs}</var>
+<arg>logsheet</arg>
+<doc>Returns the value of an environment variable with the given name.</doc>
+<status status="PASS" start="2025-12-27T12:37:46.241687" elapsed="0.001478"/>
+</kw>
+<kw name="Get Environment Variable" owner="OperatingSystem">
+<msg time="2025-12-27T12:37:46.244489" level="INFO">${ival} = 0</msg>
+<var>${ival}</var>
+<arg>rspointer</arg>
+<doc>Returns the value of an environment variable with the given name.</doc>
+<status status="PASS" start="2025-12-27T12:37:46.243826" elapsed="0.000799"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Logsheet path: ${logs}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-12-27T12:37:46.245278" elapsed="0.002299"/>
+</kw>
+<kw name="Get Current Date" owner="DateTime">
+<msg time="2025-12-27T12:37:46.248983" level="INFO">${starttime} = 2025-12-27 12:37:46.249</msg>
+<var>${starttime}</var>
+<doc>Returns current local or UTC time with an optional increment.</doc>
+<status status="PASS" start="2025-12-27T12:37:46.248280" elapsed="0.000843"/>
+</kw>
+<kw name="Open Excel" owner="ExcelLibrary">
+<arg>${datasheet}</arg>
+<doc>Open the Excel file indicated by fname</doc>
+<status status="PASS" start="2025-12-27T12:37:46.249683" elapsed="0.027154"/>
+</kw>
+<kw name="Read Cell" owner="ExcelLibrary">
+<msg time="2025-12-27T12:37:46.278281" level="INFO">Cell DemoSalesManager!</msg>
+<msg time="2025-12-27T12:37:46.278757" level="INFO">${username} = DemoSalesManager</msg>
+<var>${username}</var>
+<arg>2</arg>
+<arg>2</arg>
+<arg>0</arg>
+<doc>Return the value stored in the cell indicated by row and column</doc>
+<status status="PASS" start="2025-12-27T12:37:46.277645" elapsed="0.001222"/>
+</kw>
+<kw name="Read Cell" owner="ExcelLibrary">
+<msg time="2025-12-27T12:37:46.279858" level="INFO">Cell crmsfa!</msg>
+<msg time="2025-12-27T12:37:46.280164" level="INFO">${pwd} = crmsfa</msg>
+<var>${pwd}</var>
+<arg>2</arg>
+<arg>3</arg>
+<arg>0</arg>
+<doc>Return the value stored in the cell indicated by row and column</doc>
+<status status="PASS" start="2025-12-27T12:37:46.279430" elapsed="0.000831"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:37:46.282601" level="INFO">Typing text 'DemoSalesManager' into text field 'id=username'.</msg>
+<arg>${txt_UserId}</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-27T12:37:46.280849" elapsed="0.305603"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:37:46.587369" level="INFO">Typing password into text field 'name=PASSWORD'.</msg>
+<msg time="2025-12-27T12:37:46.676525" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${txt_Password}</arg>
+<arg>${pwd}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-27T12:37:46.586884" elapsed="0.209731"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:37:46.797388" level="INFO">Clicking button 'class=decorativeSubmit'.</msg>
+<arg>${btn_login}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-27T12:37:46.796988" elapsed="0.615176"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-27T12:37:50.414137" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-27T12:37:47.412686" elapsed="3.001649"/>
+</kw>
+<kw name="Get Title" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:37:50.425081" level="INFO">${pagetile} = Leaftaps - TestLeaf Automation Platform</msg>
+<var>${pagetile}</var>
+<doc>Returns the title of the current page.</doc>
+<status status="PASS" start="2025-12-27T12:37:50.414786" elapsed="0.010424"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-12-27T12:37:50.426765" level="INFO">Leaftaps - TestLeaf Automation Platform</msg>
+<arg>${pagetile}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-12-27T12:37:50.425687" elapsed="0.001314"/>
+</kw>
+<kw name="Get Current Date" owner="DateTime">
+<msg time="2025-12-27T12:37:50.427950" level="INFO">${endtime} = 2025-12-27 12:37:50.428</msg>
+<var>${endtime}</var>
+<doc>Returns current local or UTC time with an optional increment.</doc>
+<status status="PASS" start="2025-12-27T12:37:50.427442" elapsed="0.000656"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<kw name="ReportEvent" owner="Initiate">
+<kw name="Get Environment Variable" owner="OperatingSystem">
+<msg time="2025-12-27T12:37:50.432234" level="INFO">${logs} = C:\Users\visha\PycharmProjects\PythonProject\resultlog\Execution_LoginTest_2025-12-27-123746.xlsx</msg>
+<var>${logs}</var>
+<arg>logsheet</arg>
+<doc>Returns the value of an environment variable with the given name.</doc>
+<status status="PASS" start="2025-12-27T12:37:50.431761" elapsed="0.000571"/>
+</kw>
+<kw name="Get Environment Variable" owner="OperatingSystem">
+<msg time="2025-12-27T12:37:50.433157" level="INFO">${ival} = 0</msg>
+<var>${ival}</var>
+<arg>rspointer</arg>
+<doc>Returns the value of an environment variable with the given name.</doc>
+<status status="PASS" start="2025-12-27T12:37:50.432733" elapsed="0.000516"/>
+</kw>
+<kw name="Run Report" owner="excellog">
+<msg time="2025-12-27T12:37:50.514978" level="INFO">${rp} = 1</msg>
+<var>${rp}</var>
+<arg>${logs}</arg>
+<arg>${tscena}</arg>
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<arg>${status}</arg>
+<arg>${start}</arg>
+<arg>${end}</arg>
+<arg>${addcmt}</arg>
+<status status="PASS" start="2025-12-27T12:37:50.433684" elapsed="0.081637"/>
+</kw>
+<kw name="Set Environment Variable" owner="OperatingSystem">
+<msg time="2025-12-27T12:37:50.516543" level="INFO">Environment variable 'rspointer' set to value '1'.</msg>
+<arg>rspointer</arg>
+<arg>${rp}</arg>
+<doc>Sets an environment variable to a specified value.</doc>
+<status status="PASS" start="2025-12-27T12:37:50.516077" elapsed="0.000571"/>
+</kw>
+<arg>login page</arg>
+<arg>Web page title should be Leaftaps - TestLeaf Automation Platform</arg>
+<arg>Web page title is ${pagetile}</arg>
+<arg>PASS</arg>
+<arg>${starttime}</arg>
+<arg>${endtime}</arg>
+<arg>Web page title is ${pagetile}</arg>
+<status status="PASS" start="2025-12-27T12:37:50.430333" elapsed="0.086463"/>
+</kw>
+<arg>'${pagetile}'=='Leaftaps - TestLeaf Automation Platform'</arg>
+<arg>ReportEvent</arg>
+<arg>login page</arg>
+<arg>Web page title should be Leaftaps - TestLeaf Automation Platform</arg>
+<arg>Web page title is ${pagetile}</arg>
+<arg>PASS</arg>
+<arg>${starttime}</arg>
+<arg>${endtime}</arg>
+<arg>Web page title is ${pagetile}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-12-27T12:37:50.428543" elapsed="0.088380"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${pagetile}'!='Leaftaps - TestLeaf Automation Platform'</arg>
+<arg>ReportEvent</arg>
+<arg>login page</arg>
+<arg>Web page title should be Leaftaps - TestLeaf Automation Platform</arg>
+<arg>Web page title is ${pagetile}</arg>
+<arg>FAIL</arg>
+<arg>${starttime}</arg>
+<arg>${endtime}</arg>
+<arg>Web page title is ${pagetile}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-12-27T12:37:50.517219" elapsed="0.000786"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Logsheet path: ${logs}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-12-27T12:37:50.518299" elapsed="0.000870"/>
+</kw>
+<arg>${datasheet}</arg>
+<status status="PASS" start="2025-12-27T12:37:46.238889" elapsed="4.280476"/>
+</kw>
+<kw name="Enter into Demo Sales Manager" owner="leaftapsKeywords">
+<kw name="Get Environment Variable" owner="OperatingSystem">
+<msg time="2025-12-27T12:37:50.520979" level="INFO">${logs} = C:\Users\visha\PycharmProjects\PythonProject\resultlog\Execution_LoginTest_2025-12-27-123746.xlsx</msg>
+<var>${logs}</var>
+<arg>logsheet</arg>
+<doc>Returns the value of an environment variable with the given name.</doc>
+<status status="PASS" start="2025-12-27T12:37:50.520702" elapsed="0.000332"/>
+</kw>
+<kw name="Get Environment Variable" owner="OperatingSystem">
+<msg time="2025-12-27T12:37:50.521683" level="INFO">${ival} = 1</msg>
+<var>${ival}</var>
+<arg>rspointer</arg>
+<doc>Returns the value of an environment variable with the given name.</doc>
+<status status="PASS" start="2025-12-27T12:37:50.521260" elapsed="0.000534"/>
+</kw>
+<kw name="Get Current Date" owner="DateTime">
+<msg time="2025-12-27T12:37:50.522553" level="INFO">${starttime} = 2025-12-27 12:37:50.522</msg>
+<var>${starttime}</var>
+<doc>Returns current local or UTC time with an optional increment.</doc>
+<status status="PASS" start="2025-12-27T12:37:50.522092" elapsed="0.000529"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:37:50.523411" level="INFO">Clicking link 'link=CRM/SFA'.</msg>
+<arg>${lnk_crmsfa}</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-27T12:37:50.522925" elapsed="1.261641"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-27T12:37:54.786111" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-27T12:37:51.784972" elapsed="3.001382"/>
+</kw>
+<kw name="Get Title" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:37:54.797567" level="INFO">${pagetitle} = My Home | opentaps CRM</msg>
+<var>${pagetitle}</var>
+<doc>Returns the title of the current page.</doc>
+<status status="PASS" start="2025-12-27T12:37:54.786738" elapsed="0.010880"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-12-27T12:37:54.798141" level="INFO">My Home | opentaps CRM</msg>
+<arg>${pagetitle}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-12-27T12:37:54.797803" elapsed="0.000416"/>
+</kw>
+<kw name="Get Current Date" owner="DateTime">
+<msg time="2025-12-27T12:37:54.798674" level="INFO">${endtime} = 2025-12-27 12:37:54.799</msg>
+<var>${endtime}</var>
+<doc>Returns current local or UTC time with an optional increment.</doc>
+<status status="PASS" start="2025-12-27T12:37:54.798432" elapsed="0.000280"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<kw name="ReportEvent" owner="Initiate">
+<kw name="Get Environment Variable" owner="OperatingSystem">
+<msg time="2025-12-27T12:37:54.800256" level="INFO">${logs} = C:\Users\visha\PycharmProjects\PythonProject\resultlog\Execution_LoginTest_2025-12-27-123746.xlsx</msg>
+<var>${logs}</var>
+<arg>logsheet</arg>
+<doc>Returns the value of an environment variable with the given name.</doc>
+<status status="PASS" start="2025-12-27T12:37:54.800071" elapsed="0.000221"/>
+</kw>
+<kw name="Get Environment Variable" owner="OperatingSystem">
+<msg time="2025-12-27T12:37:54.800600" level="INFO">${ival} = 1</msg>
+<var>${ival}</var>
+<arg>rspointer</arg>
+<doc>Returns the value of an environment variable with the given name.</doc>
+<status status="PASS" start="2025-12-27T12:37:54.800445" elapsed="0.000186"/>
+</kw>
+<kw name="Run Report" owner="excellog">
+<msg time="2025-12-27T12:37:54.838300" level="INFO">${rp} = 2</msg>
+<var>${rp}</var>
+<arg>${logs}</arg>
+<arg>${tscena}</arg>
+<arg>${expected}</arg>
+<arg>${actual}</arg>
+<arg>${status}</arg>
+<arg>${start}</arg>
+<arg>${end}</arg>
+<arg>${addcmt}</arg>
+<status status="PASS" start="2025-12-27T12:37:54.800780" elapsed="0.037577"/>
+</kw>
+<kw name="Set Environment Variable" owner="OperatingSystem">
+<msg time="2025-12-27T12:37:54.838999" level="INFO">Environment variable 'rspointer' set to value '2'.</msg>
+<arg>rspointer</arg>
+<arg>${rp}</arg>
+<doc>Sets an environment variable to a specified value.</doc>
+<status status="PASS" start="2025-12-27T12:37:54.838676" elapsed="0.000391"/>
+</kw>
+<arg>login page</arg>
+<arg>Expected title: My Home | opentaps CRM</arg>
+<arg>Actual title: ${pagetitle}</arg>
+<arg>PASS</arg>
+<arg>${starttime}</arg>
+<arg>${endtime}</arg>
+<arg>Title validation</arg>
+<status status="PASS" start="2025-12-27T12:37:54.799575" elapsed="0.039585"/>
+</kw>
+<arg>'${pagetitle}'=='My Home | opentaps CRM'</arg>
+<arg>ReportEvent</arg>
+<arg>login page</arg>
+<arg>Expected title: My Home | opentaps CRM</arg>
+<arg>Actual title: ${pagetitle}</arg>
+<arg>PASS</arg>
+<arg>${starttime}</arg>
+<arg>${endtime}</arg>
+<arg>Title validation</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-12-27T12:37:54.798918" elapsed="0.040320"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${pagetitle}'!='My Home | opentaps CRM'</arg>
+<arg>ReportEvent</arg>
+<arg>login page</arg>
+<arg>Expected title: My Home | opentaps CRM</arg>
+<arg>Actual title: ${pagetitle}</arg>
+<arg>FAIL</arg>
+<arg>${starttime}</arg>
+<arg>${endtime}</arg>
+<arg>Title validation</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-12-27T12:37:54.839386" elapsed="0.000347"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Logsheet path: ${logs}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-12-27T12:37:54.839860" elapsed="0.000411"/>
+</kw>
+<status status="PASS" start="2025-12-27T12:37:50.520212" elapsed="4.320152"/>
+</kw>
+<kw name="Close Browser" owner="CustKeywords">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-12-27T12:37:54.841080" elapsed="2.238981"/>
+</kw>
+<status status="PASS" start="2025-12-27T12:37:54.840842" elapsed="2.239800"/>
+</kw>
+<status status="PASS" start="2025-12-27T12:37:46.193608" elapsed="10.890648"/>
+</test>
+<kw name="Close Browser" owner="CustKeywords" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-12-27T12:37:57.093745" elapsed="0.002028"/>
+</kw>
+<status status="PASS" start="2025-12-27T12:37:57.092362" elapsed="0.003788"/>
+</kw>
+<status status="PASS" start="2025-12-27T12:37:40.246333" elapsed="16.849985"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="LoginTestCase" id="s1" pass="1" fail="0" skip="0">LoginTestCase</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

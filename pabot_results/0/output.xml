@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2025-12-27T12:31:52.856498" rpa="false" schemaversion="5">
+<suite id="s1" name="PythonProject" source="C:\Users\visha\PycharmProjects\PythonProject">
+<suite id="s1-s1" name="Tests" source="C:\Users\visha\PycharmProjects\PythonProject\tests">
+<suite id="s1-s1-s1" name="AutomationPracticeTestCase" source="C:\Users\visha\PycharmProjects\PythonProject\tests\AutomationPracticeTestCase.robot">
+<kw name="Open Browser And Launch App" owner="CustKeywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:31:53.224548" level="INFO">Opening browser 'Chrome' to base url 'https://rahulshettyacademy.com/AutomationPractice/'.</msg>
+<arg>${APP_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-12-27T12:31:53.224164" elapsed="4.217332"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-12-27T12:31:57.442226" elapsed="0.177750"/>
+</kw>
+<arg>${APP_URL}</arg>
+<arg>${BROWSER}</arg>
+<status status="PASS" start="2025-12-27T12:31:53.223063" elapsed="4.397377"/>
+</kw>
+<test id="s1-s1-s1-t1" name="LoginTest" line="21">
+<kw name="Play with radio button" owner="AutomationPracticeKeywords">
+<kw name="Get WebElements" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:31:57.650232" level="INFO">${radios} = [&lt;selenium.webdriver.remote.webelement.WebElement (session="0802d12f717ffd1999f6fed51069a08f", element="f.18A8929BE70A86554A6673FAA5D968B5.d.07992E45D5D6ACFFBD7259D535E4BDDF.e.3")&gt;, &lt;selenium.webdrive...</msg>
+<var>${radios}</var>
+<arg>${radio_click}</arg>
+<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
+<status status="PASS" start="2025-12-27T12:31:57.623600" elapsed="0.026832"/>
+</kw>
+<kw name="Get Length" owner="BuiltIn">
+<msg time="2025-12-27T12:31:57.652539" level="INFO">Length is 3.</msg>
+<msg time="2025-12-27T12:31:57.653215" level="INFO">${count} = 3</msg>
+<var>${count}</var>
+<arg>${radios}</arg>
+<doc>Returns and logs the length of the given item as an integer.</doc>
+<status status="PASS" start="2025-12-27T12:31:57.650941" elapsed="0.002452"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-12-27T12:31:57.655509" level="INFO">Found 3 radio buttons</msg>
+<arg>Found ${count} radio buttons</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-12-27T12:31:57.653994" elapsed="0.001737"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:31:57.683202" level="INFO">${value} = radio1</msg>
+<var>${value}</var>
+<arg>${radio}</arg>
+<arg>value</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2025-12-27T12:31:57.657919" elapsed="0.025406"/>
+</kw>
+<if>
+<branch type="IF" condition="'${value}' == '${radiobuttonValue}'">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${radio_click}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2025-12-27T12:31:57.685614" elapsed="0.000500"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${radio}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-12-27T12:31:57.686704" elapsed="0.000299"/>
+</kw>
+<kw name="Exit For Loop" owner="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<status status="NOT RUN" start="2025-12-27T12:31:57.687566" elapsed="0.000502"/>
+</kw>
+<status status="NOT RUN" start="2025-12-27T12:31:57.683742" elapsed="0.004597"/>
+</branch>
+<status status="PASS" start="2025-12-27T12:31:57.683649" elapsed="0.004937"/>
+</if>
+<var name="${radio}">&lt;selenium.webdriver.remote.webelement.WebElement (session="0802d12f717ffd1999f6fed51069a08f", element="f.18A8929BE70A86554A6673FAA5D968B5.d.07992E45D5D6ACFFBD7259D535E4BDDF.e.3")&gt;</var>
+<status status="PASS" start="2025-12-27T12:31:57.657217" elapsed="0.031498"/>
+</iter>
+<iter>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:31:57.706535" level="INFO">${value} = radio2</msg>
+<var>${value}</var>
+<arg>${radio}</arg>
+<arg>value</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2025-12-27T12:31:57.690293" elapsed="0.016366"/>
+</kw>
+<if>
+<branch type="IF" condition="'${value}' == '${radiobuttonValue}'">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${radio_click}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-27T12:31:57.708073" elapsed="0.046001"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:31:57.755605" level="INFO">Clicking element '&lt;selenium.webdriver.remote.webelement.WebElement (session="0802d12f717ffd1999f6fed51069a08f", element="f.18A8929BE70A86554A6673FAA5D968B5.d.07992E45D5D6ACFFBD7259D535E4BDDF.e.4")&gt;'.</msg>
+<arg>${radio}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-27T12:31:57.754688" elapsed="0.285053"/>
+</kw>
+<kw name="Exit For Loop" owner="BuiltIn">
+<msg time="2025-12-27T12:31:58.041792" level="INFO">Exiting for loop altogether.</msg>
+<doc>Stops executing the enclosing FOR loop.</doc>
+<status status="PASS" start="2025-12-27T12:31:58.040353" elapsed="0.001730"/>
+</kw>
+<status status="PASS" start="2025-12-27T12:31:57.707025" elapsed="0.335283"/>
+</branch>
+<status status="PASS" start="2025-12-27T12:31:57.706938" elapsed="0.335696"/>
+</if>
+<var name="${radio}">&lt;selenium.webdriver.remote.webelement.WebElement (session="0802d12f717ffd1999f6fed51069a08f", element="f.18A8929BE70A86554A6673FAA5D968B5.d.07992E45D5D6ACFFBD7259D535E4BDDF.e.4")&gt;</var>
+<status status="PASS" start="2025-12-27T12:31:57.689518" elapsed="0.353249"/>
+</iter>
+<var>${radio}</var>
+<value>@{radios}</value>
+<status status="PASS" start="2025-12-27T12:31:57.656046" elapsed="0.387062"/>
+</for>
+<arg>${radiobuttonValue}</arg>
+<status status="PASS" start="2025-12-27T12:31:57.622372" elapsed="0.421256"/>
+</kw>
+<kw name="Capture Screenshot" owner="AutomationPracticeKeywords">
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:31:58.255596" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-12-27T12:31:58.045929" elapsed="0.210065"/>
+</kw>
+<status status="PASS" start="2025-12-27T12:31:58.044364" elapsed="0.211997"/>
+</kw>
+<kw name="Play with list" owner="AutomationPracticeKeywords">
+<kw name="Select From List By Index" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:31:58.260078" level="INFO">Selecting options from selection list 'id=dropdown-class-example' by index 1.</msg>
+<arg>${select_dropdown}</arg>
+<arg>${index}</arg>
+<doc>Selects options from selection list ``locator`` by ``indexes``.</doc>
+<status status="PASS" start="2025-12-27T12:31:58.258868" elapsed="0.252306"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-27T12:32:00.513953" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-27T12:31:58.511804" elapsed="2.002325"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:32:00.687060" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-12-27T12:32:00.514427" elapsed="0.172818"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:32:00.688966" level="INFO">Selecting options from selection list 'id=dropdown-class-example' by value option3.</msg>
+<arg>${select_dropdown}</arg>
+<arg>${value}</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-12-27T12:32:00.687988" elapsed="0.195274"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-27T12:32:02.886957" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-27T12:32:00.883724" elapsed="2.003697"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:32:03.130844" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-3.png"&gt;&lt;img src="selenium-screenshot-3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-12-27T12:32:02.888274" elapsed="0.242727"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:32:03.131608" level="INFO">Selecting options from selection list 'id=dropdown-class-example' by label Option1.</msg>
+<arg>${select_dropdown}</arg>
+<arg>${label}</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="PASS" start="2025-12-27T12:32:03.131215" elapsed="0.218253"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-12-27T12:32:05.351214" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-12-27T12:32:03.349731" elapsed="2.001798"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:32:05.658180" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-4.png"&gt;&lt;img src="selenium-screenshot-4.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-12-27T12:32:05.352096" elapsed="0.306352"/>
+</kw>
+<arg>${index}</arg>
+<arg>${value}</arg>
+<arg>${label}</arg>
+<status status="PASS" start="2025-12-27T12:31:58.257096" elapsed="7.401568"/>
+</kw>
+<kw name="Play with Checkbox" owner="AutomationPracticeKeywords">
+<kw name="Get WebElements" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:32:05.697158" level="INFO">${checks} = [&lt;selenium.webdriver.remote.webelement.WebElement (session="0802d12f717ffd1999f6fed51069a08f", element="f.18A8929BE70A86554A6673FAA5D968B5.d.07992E45D5D6ACFFBD7259D535E4BDDF.e.8")&gt;, &lt;selenium.webdrive...</msg>
+<var>${checks}</var>
+<arg>${checkbox_click}</arg>
+<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
+<status status="PASS" start="2025-12-27T12:32:05.660087" elapsed="0.037176"/>
+</kw>
+<kw name="Get Length" owner="BuiltIn">
+<msg time="2025-12-27T12:32:05.698462" level="INFO">Length is 3.</msg>
+<msg time="2025-12-27T12:32:05.698622" level="INFO">${count} = 3</msg>
+<var>${count}</var>
+<arg>${checks}</arg>
+<doc>Returns and logs the length of the given item as an integer.</doc>
+<status status="PASS" start="2025-12-27T12:32:05.697570" elapsed="0.001100"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-12-27T12:32:05.699543" level="INFO">Found 3 radio buttons</msg>
+<arg>Found ${count} radio buttons</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-12-27T12:32:05.698928" elapsed="0.000732"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:32:05.719537" level="INFO">${value} = option1</msg>
+<var>${value}</var>
+<arg>${check}</arg>
+<arg>value</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2025-12-27T12:32:05.700768" elapsed="0.018863"/>
+</kw>
+<if>
+<branch type="IF" condition="'${value}' == '${checkboxValue}'">
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${check}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-12-27T12:32:05.720642" elapsed="0.000200"/>
+</kw>
+<kw name="Exit For Loop" owner="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<status status="NOT RUN" start="2025-12-27T12:32:05.721082" elapsed="0.000197"/>
+</kw>
+<status status="NOT RUN" start="2025-12-27T12:32:05.719886" elapsed="0.001487"/>
+</branch>
+<status status="PASS" start="2025-12-27T12:32:05.719835" elapsed="0.001626"/>
+</if>
+<var name="${check}">&lt;selenium.webdriver.remote.webelement.WebElement (session="0802d12f717ffd1999f6fed51069a08f", element="f.18A8929BE70A86554A6673FAA5D968B5.d.07992E45D5D6ACFFBD7259D535E4BDDF.e.8")&gt;</var>
+<status status="PASS" start="2025-12-27T12:32:05.700415" elapsed="0.021093"/>
+</iter>
+<iter>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:32:05.741561" level="INFO">${value} = option2</msg>
+<var>${value}</var>
+<arg>${check}</arg>
+<arg>value</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2025-12-27T12:32:05.722158" elapsed="0.019521"/>
+</kw>
+<if>
+<branch type="IF" condition="'${value}' == '${checkboxValue}'">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:32:05.743229" level="INFO">Clicking element '&lt;selenium.webdriver.remote.webelement.WebElement (session="0802d12f717ffd1999f6fed51069a08f", element="f.18A8929BE70A86554A6673FAA5D968B5.d.07992E45D5D6ACFFBD7259D535E4BDDF.e.9")&gt;'.</msg>
+<arg>${check}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-27T12:32:05.742656" elapsed="0.140223"/>
+</kw>
+<kw name="Exit For Loop" owner="BuiltIn">
+<msg time="2025-12-27T12:32:05.883432" level="INFO">Exiting for loop altogether.</msg>
+<doc>Stops executing the enclosing FOR loop.</doc>
+<status status="PASS" start="2025-12-27T12:32:05.883058" elapsed="0.000451"/>
+</kw>
+<status status="PASS" start="2025-12-27T12:32:05.741929" elapsed="0.141636"/>
+</branch>
+<status status="PASS" start="2025-12-27T12:32:05.741883" elapsed="0.141736"/>
+</if>
+<var name="${check}">&lt;selenium.webdriver.remote.webelement.WebElement (session="0802d12f717ffd1999f6fed51069a08f", element="f.18A8929BE70A86554A6673FAA5D968B5.d.07992E45D5D6ACFFBD7259D535E4BDDF.e.9")&gt;</var>
+<status status="PASS" start="2025-12-27T12:32:05.721826" elapsed="0.161817"/>
+</iter>
+<var>${check}</var>
+<value>@{checks}</value>
+<status status="PASS" start="2025-12-27T12:32:05.699835" elapsed="0.183860"/>
+</for>
+<arg>${checkboxValue}</arg>
+<status status="PASS" start="2025-12-27T12:32:05.659246" elapsed="0.224536"/>
+</kw>
+<kw name="Capture Screenshot" owner="AutomationPracticeKeywords">
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-12-27T12:32:06.141240" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-5.png"&gt;&lt;img src="selenium-screenshot-5.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-12-27T12:32:05.884245" elapsed="0.257211"/>
+</kw>
+<status status="PASS" start="2025-12-27T12:32:05.883930" elapsed="0.257699"/>
+</kw>
+<status status="PASS" start="2025-12-27T12:31:57.620724" elapsed="8.521087"/>
+</test>
+<kw name="Close Browser" owner="CustKeywords" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-12-27T12:32:06.142994" elapsed="2.231757"/>
+</kw>
+<status status="PASS" start="2025-12-27T12:32:06.142588" elapsed="2.232450"/>
+</kw>
+<status status="PASS" start="2025-12-27T12:31:52.911842" elapsed="15.463317"/>
+</suite>
+<status status="PASS" start="2025-12-27T12:31:52.910593" elapsed="15.466959"/>
+</suite>
+<status status="PASS" start="2025-12-27T12:31:52.884367" elapsed="15.493999"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="PythonProject" id="s1" pass="1" fail="0" skip="0">PythonProject</stat>
+<stat name="Tests" id="s1-s1" pass="1" fail="0" skip="0">PythonProject.Tests</stat>
+<stat name="AutomationPracticeTestCase" id="s1-s1-s1" pass="1" fail="0" skip="0">PythonProject.Tests.AutomationPracticeTestCase</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
